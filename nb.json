@@ -4067,7 +4067,7 @@
 		"afterlife": "Etterlivet",
 		"age_gap": "Aldersforskjell",
 		"age_regression": "Aldersregresjon",
-		"agender": "Agender",
+		"agender": "Kjønnsløs",
 		"agriculture": "Landbruk",
 		"airsoft": "Airsoft",
 		"alchemy": "Alkymi",
@@ -4196,7 +4196,7 @@
 		"food": "Mat",
 		"football": "Fotball",
 		"foreign": "Utenlandsk",
-		"found_family": "Valgt familie",
+		"found_family": "Funnet familie",
 		"fugitive": "Rømling",
 		"full_cgi": "Full CGI",
 		"full_color": "Full farge",
@@ -4409,7 +4409,7 @@
 		"brainwashing": "Hjernevasking",
 		"graduation_project": "Avgangsprosjekt",
 		"human_experimentation": "Menneskelig eksperimentering",
-		"interspecies": "Interspesifikk",
+		"interspecies": "Mellom arter",
 		"short-form_chapter": "Kapittel på én side",
 		"prophecy": "Profeti",
 		"cheating": "Utroskap",
@@ -6852,7 +6852,7 @@
 			"copied": "Kopiert!",
 			"highscores": "Ledertavle",
 			"player": "Spiller",
-			"not_on_day": "Sen fullførting",
+			"not_on_day": "Sen fullføring",
 			"no_plays": "Ingen har spilt"
 		}
 	}
