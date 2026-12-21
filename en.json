@@ -5,6 +5,10 @@
 		"language_code": "en",
 		"creators": "Egerod"
 	},
+	"site": {
+		"title": "AMQ - Anime Music Quiz",
+		"description": "The #1 Anime Music Quiz game, play solo or with friends for free and explore an unlimited number of quizzes built from your anime lists."
+	},
 	"common": {
 		"ui": {
 			"translation_coverage": "Translation Coverage",
@@ -97,12 +101,15 @@
 			"invalid_email": "Not a valid email",
 			"no_country": "No country of residence provided",
 			"disabled": "Registration is disabled",
+			"captcha_failed": "Could not verify you're human, please try again",
+			"captcha_not_ready": "Please wait a moment for the captcha to finish, then try again",
 			"unknown_country": "Unknown country of residence",
 			"username_taken": "Username is already taken",
 			"email_taken": "Email is already registered",
 			"email_sent": "Verification email has been successfully sent to _EMAIL_",
 			"email_length": "Email must be at most 255 characters",
 			"account_created": "Account _NAME_ was successfully created",
+			"unexpected_error": "An unexpected error occurred, please try again later",
 			"country": {
 				"afghanistan": "Afghanistan",
 				"aland_islands": "Åland Islands",
@@ -790,7 +797,9 @@
 					"setting_update_failed": {
 						"title": "Update Failed",
 						"message": "Something went wrong saving the settings. Please try again."
-					}
+					},
+					"invite_guest_title": "Can't Invite Guest",
+					"invite_guest_message": "_NAME_ is using a guest account, and guest accounts can't join custom AMQdles"
 				},
 				"name_label": "Name",
 				"name_placeholder": "AMQdle Name",
@@ -1119,10 +1128,16 @@
 		},
 		"world_cup": {
 			"name": {
-				"participant": "World Cup _YEAR_ Participant"
+				"participant": "World Cup _YEAR_ Participant",
+				"top8": "World Cup _YEAR_ Top 8",
+				"top3": "World Cup _YEAR_ Top 3",
+				"winner": "World Cup _YEAR_ Winner"
 			},
 			"description": {
-				"participant": "Participated in the World Cup _YEAR_ tournament"
+				"participant": "Participated in the World Cup _YEAR_ tournament",
+				"top8": "Got Top 8 in the World Cup _YEAR_ tournament",
+				"top3": "Got Top 3 in the World Cup _YEAR_ tournament",
+				"winner": "Won the World Cup _YEAR_ tournament"
 			}
 		}
 	},
@@ -1660,6 +1675,15 @@
 				"ends_in": "Ends in _NUMBER_ days",
 				"extended_description": "Promo event that allows you to roll the animated _NAME_ alt. version in the ticket system without first unlocking the base _NAME2_ legendary skin."
 			},
+			"background_promo": {
+				"title": "_NAME_ Promo",
+				"season_names": {
+					"christmas": "Christmas"
+				},
+				"description": "Guranteed on _NAME_ 10 rolls",
+				"ends_in": "Ends in _NUMBER_ days",
+				"extended_description": "To celebrate _NAME_, 10 rolls using avatar tokens for _NAME2_ is guranteed to include this years _NAME3_ background (if not already unlocked)."
+			},
 			"info": {
 				"title": "Ticket System",
 				"description": "The Ticket System allows players to spend tickets to unlock exclusive skins, skin versions, emotes, avatar backgrounds and decorations.",
@@ -1804,7 +1828,8 @@
 			"summer_games": "Being a timid girl, people didn't have much trust in Miyu being able to become a professional gymnast. But her talent and hard work proved them all wrong, and she's now ready to display her skills at the yearly summer games."
 		},
 		"shiina": {
-			"standard": "Spending her childhood watching idols on television, Shiina dreamed of becoming one herself. Her dream finally started to come true as she began in highschool and was able to land the job as a local idol for her city."
+			"standard": "Spending her childhood watching idols on television, Shiina dreamed of becoming one herself. Her dream finally started to come true as she began in highschool and was able to land the job as a local idol for her city.",
+			"water_princess": "Shiina was scouted to perform a unique concert that felt magical. What she didn’t know was that it was actual magic cast by Miyu, who was helping a tribe of water spirits in need of a songstress water princess."
 		},
 		"mizuki": {
 			"standard": "Mizuki serves as the shrine maiden at her popular shrine, sharing her blessing with its many visitors. Blessings which often end up in her favor. She often gets visits from Komugi who's annoyed that the shrine is leaving Komugi's forgotten.",
@@ -1975,6 +2000,9 @@
 		},
 		"nyaka": {
 			"standard": "Nyaka was originally an autonomous support unit, but after gaining sentience she ditched that role, and ventured out to explore the universe. She now works with Hinase, as her supporter during operations."
+		},
+		"tetsuro": {
+			"standard": "Tetsuro always had a strong sense of justice and a short temper. This often landed him in trouble with authorities, from beating up bullies in school to delinquents in town. Because of this Tetsuro drifts from town to town taking on odd jobs."
 		},
 		"unknown": "Unknown"
 	},

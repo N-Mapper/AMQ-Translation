@@ -348,7 +348,10 @@
 				"yemen": "Jemen",
 				"zambia": "Zambia",
 				"zimbabwe": "Zimbabwe"
-			}
+			},
+			"captcha_failed": "Kunne ikke verifisere deg som menneske, prøv igjen",
+			"captcha_not_ready": "Vent et øyeblikk for captchaen til å fullføre, også prøv igjen",
+			"unexpected_error": "En uventet feil oppsto, prøv igjen senere"
 		},
 		"guest_account": {
 			"title": "Gjestekonto",
@@ -780,7 +783,7 @@
 						"title": "Opphev utestengelse?",
 						"message": "_NAME_ vil kunne bli med på AMQdle igjen.",
 						"restore_highscores": "Gjennopprett deres skjulte resultater",
-						"Mconfirm_button": "Opphev"
+						"confirm_button": "Opphev"
 					},
 					"load_failed": {
 						"title": "Innlasting mislykkes",
@@ -790,7 +793,9 @@
 					"setting_update_failed": {
 						"title": "Oppdateringsfeil",
 						"message": "Noe gikk galt ved lagring av innstillinger. Prøv på nytt."
-					}
+					},
+					"invite_guest_title": "Kan ikke invitere gjester",
+					"invite_guest_message": "_NAME_ bruker en gjestekonto, og gjestekontoer kan ikke bli med i selvskapte AMQdle-er"
 				},
 				"name_label": "Navn",
 				"name_placeholder": "AMQdle navn",
@@ -829,8 +834,8 @@
 			},
 			"date_text": {
 				"today": "Idag",
-				"reset_time": "Nye quizer utgis hver dag _DATE_",
-				"oldest_version": "Ingen eldre versjonen er tilgjengelig for denne quizen",
+				"reset_time": "Nye quizer utgis hver dag kl._DATE_",
+				"oldest_version": "Ingen eldre versjon er tilgjengelig for denne quizen",
 				"future_date": "Quiz har ikke blitt utgitt enda"
 			}
 		}
@@ -1085,10 +1090,16 @@
 		},
 		"world_cup": {
 			"name": {
-				"participant": "Verdensmesterskap _YEAR_ deltaker"
+				"participant": "Verdensmesterskap _YEAR_ deltaker",
+				"top8": "Verdensmesterskap _YEAR_ topp 8",
+				"top3": "Verdensmesterskap _YEAR_ topp 3",
+				"winner": "Verdensmesterskap _YEAR_ Vinner"
 			},
 			"description": {
-				"participant": "Deltok i Verdensmesterskap turneringen _YEAR_"
+				"participant": "Deltok i Verdensmesterskap turneringen _YEAR_",
+				"top8": "Fikk topp 8 i verdensmeterskap turneringen _YEAR_",
+				"top3": "Fikk topp 3 i verdensmeterskap turneringen _YEAR_",
+				"winner": "Vant verdensmeterskap turneringen _YEAR_"
 			}
 		}
 	},
@@ -1659,7 +1670,16 @@
 			"subtotal": "Delsum",
 			"sales_tax": "moms.",
 			"total": "Sum",
-			"gift_message_placeholder": "Skriv inn en gavemelding (valgfri)"
+			"gift_message_placeholder": "Skriv inn en gavemelding (valgfri)",
+			"background_promo": {
+				"title": "_NAME_ promo",
+				"season_names": {
+					"christmas": "Jul"
+				},
+				"description": "Garantert på _NAME_ 10 spinn",
+				"ends_in": "Slutter om_NUMBER_ dager",
+				"extended_description": "For å feire _NAME_, 10 spinn ved bruk av avatar tokens for _NAME2_ er garantert å inkludere dette åres _NAME3_ bakgrunn (hvis ikke allerede låst opp)"
+			}
 		},
 		"avatar_tokens": {
 			"title": "Avatar tokens",
@@ -1770,7 +1790,8 @@
 			"summer_games": "Som en sky jente hadde ikke folk mye tillit til at Miyu kunne bli en profesjonell gymnast. Men talentet og hardt arbeid motbeviste dem, og hun er nå klar til å vise frem ferdighetene sine i de årlige sommerlekene."
 		},
 		"shiina": {
-			"standard": "Shiina tilbrakte barndommen sin med å se på idoler på TV, og drømte å bli et selv. Drømmen hennes begynte endelig å gå i oppfyllelse da hun begynte på videregående og klarte å lande jobben som et lokalt idol for byen sin."
+			"standard": "Shiina tilbrakte barndommen sin med å se på idoler på TV, og drømte å bli et selv. Drømmen hennes begynte endelig å gå i oppfyllelse da hun begynte på videregående og klarte å lande jobben som et lokalt idol for byen sin.",
+			"water_princess": "Shiina var valgt for å utføre en unik konsert som føltes magisk. Hva hun ikke viste var at det faktisk var magi utført av Miyu, som hadde hjelp fra en stamme av vann ånder i søken etter en sangerinne vann prinsesse."
 		},
 		"mizuki": {
 			"standard": "Mizuki fungerer som prestinnen i sin populære helligdom, og deler sin velsignelse med de mange besøkende. Velsignelser som ofte ender opp i hennes favør. Hun får ofte besøk av Komugi, som er irritert over at helligdommen hennes blir bortglemt.",
@@ -1942,6 +1963,9 @@
 		},
 		"nyaka": {
 			"standard": "Nyaka var originalt en autonom støtte enhet, men etter å ha fått bevissthet droppet hun rollen, og reste ut for å utforske universe. Hun jobber nå med Hinase, som hennes støtte under operasjoner."
+		},
+		"tetsuro": {
+			"standard": "Tetsuro hadde alltid en sterk sans for rettferdighet og kort lunte. Dette ofte førte til at han kom i trøbble med autoriteter, fra banke opp mobbere på skolen til delinkventer i byen. På grunn av dette drar Tetsuro fra by til by og tar strøjobber."
 		}
 	},
 	"song_library": {
@@ -4389,7 +4413,7 @@
 		"vikings": "Vikinger",
 		"villainess": "Skurkinne",
 		"virtual_world": "Virtuell verden",
-		"vocal_synth": "Vokalsynthesizer",
+		"vocal_synth": "Stemme-synthesizer",
 		"volleyball": "Volleyball",
 		"vtuber": "VTuber",
 		"war": "Krig",
@@ -4417,7 +4441,7 @@
 		"inseki": "Inseki",
 		"exiled": "Eksil",
 		"middle_east": "Midtøsten",
-		"ice_sports": "is-idrett",
+		"ice_sports": "Is-idrett",
 		"crafts": "Håndverk",
 		"poverty": "Fattigdom"
 	},
@@ -6855,5 +6879,9 @@
 			"not_on_day": "Sen fullføring",
 			"no_plays": "Ingen har spilt"
 		}
+	},
+	"site": {
+		"title": "AMQ - Anime Music Quiz",
+		"description": "#1 anime musikk quiz spill, spill solo eller med venner gratis og utforsk et ubegrenset antall quizer skapt utifra deres lister"
 	}
 }
